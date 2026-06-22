@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-accent: #dc2626;
+  --color-accent-hover: #b91c1c;
+}
+
+body {
+  font-family: var(--font-sans);
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+.prose-content {
+  @apply leading-relaxed text-slate-700;
+  white-space: pre-wrap;
+}
